@@ -34,3 +34,5 @@ There should be at least 12 levels for the player to complete. For each five “
 > * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the mid-way checkpoint
 * Player should defeat the “boss” enemy object to complete the level
 > * Player should jump on the boss enemy a total of three times in order to defeat it 
+
+Note: This is an early project brainstorming breakdown. The final project may differ from what has been outlined in this wiki
