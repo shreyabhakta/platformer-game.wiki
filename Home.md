@@ -13,10 +13,12 @@ At the end of the four weeks I want a level-based platform game. The user should
 * Background music toggle button
 * Settings cog button
 * Level select/progress button
+
 **Player Controls:**
 * Analog Stick for left/right movement
 * Tap to jump
 There should be at least 12 levels for the player to complete. For each five “regular” levels, there will be a “boss” level.
+
 **Regular Level:**
 * Player should be able to collect coin-like objects
 * Player should encounter at least five enemy objects
@@ -24,6 +26,7 @@ There should be at least 12 levels for the player to complete. For each five “
 * Player should encounter mid-way checkpoint
 > * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the level starting point
 * Player should reach the end checkpoint to complete level
+
 **Boss Level:**
 * Player should be able to collect coin-like objects
 * Player should encounter at least seven enemy objects
