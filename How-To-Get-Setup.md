@@ -21,7 +21,7 @@ You should now have the project set up. Within the GitHub Desktop App you should
 
 ## Import Repository Option #2: Terminal
 Please open the terminal app and complete the following steps:
-1) cd into your projects folder or the location where you want to download the repository
+1) `cd` into your projects folder or the location where you want to download the repository
 2) `git clone git@github.com:shreyabhakta/platformer-game.git`
 3) You should see that the repository is in the specified file location
 4) Open Unity Hub and click "ADD"
