@@ -20,19 +20,19 @@ There should be at least 12 levels for the player to complete. For each five “
 **Regular Level:**
 * Player should be able to collect coin-like objects
 * Player should encounter at least five enemy objects
-> * Player should jump on the enemy object once in order to defeat it
+  * Player should jump on the enemy object once in order to defeat it
 * Player should encounter mid-way checkpoint
-> * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the level starting point
+  * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the level starting point
 * Player should reach the end checkpoint to complete level
 
 **Boss Level:**
 * Player should be able to collect coin-like objects
 * Player should encounter at least seven enemy objects
 * Player should encounter mid-way checkpoint
-> * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the level starting point
+  * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the level starting point
 * Player should encounter a checkpoint at the boss level
-> * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the mid-way checkpoint
+  * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the mid-way checkpoint
 * Player should defeat the “boss” enemy object to complete the level
-> * Player should jump on the boss enemy a total of three times in order to defeat it 
+  * Player should jump on the boss enemy a total of three times in order to defeat it 
 
 Note: This is an early project brainstorming breakdown. The final project may differ from what has been outlined in this wiki
