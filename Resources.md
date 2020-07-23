@@ -1,0 +1,13 @@
+# Need Help?
+Don't worry, I got you! Down below I have links to various topics. Note: This does not cover every possible problem you may face. I encourage you to add more resources to this list.
+
+# Learning Resources
+### Unity Learn Premium
+With Unity Pro, you are able to access exclusive learning resources from Unity by going [here](https://learn.unity.com/). There are several projects, courses, and tutorials available for you to download and view.
+### YouTube Channels
+There are several YouTube channels that cover similar content. I have linked below some places to start out. Please feel free to add to this list.
+* [Brackeys](https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA)
+* [Charger Games](https://www.youtube.com/channel/UChvLQbvpw2pfODgOmdS4ZSQ)
+
+
+
