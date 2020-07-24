@@ -2,7 +2,7 @@
 The goal for this project is to complete a mobile platform game within a four week timeline. Further maintenance and development should not be required at the end of this project. The target platforms are Android and iOS.
 
 ## Tools
-The required tools for this project are Unity, GitHub, and a C# compatible IDE or text editor. A GitHub account must be created to gain access to the student license for Unity. The student license will allow access to Unity Pro. Please refer to the setup wiki page to get started. Unity, Youtube, and other online resources are available to help improve understanding of functionality. I highly encourage downloading the available projects and walkthrough the corresponding tutorials in the game engine itself.
+The required tools for this project are Unity, GitHub, and a C# compatible IDE or text editor. A GitHub account must be created to gain access to the student license for Unity. The student license will allow access to Unity Pro. Please refer to the setup wiki page to get started. Unity, Youtube, and other online resources are available to help improve understanding of functionality. I highly encourage downloading the available projects and walkthrough the corresponding tutorials in the game engine itself. We will be using a tile-based workflow.
 
 ## Requirements
 At the end of the four weeks I want a level-based 2D platform game. The user should be able to open the app to the main screen. Listed on the main screen should be:
@@ -15,6 +15,7 @@ At the end of the four weeks I want a level-based 2D platform game. The user sho
 **Player Controls:**
 * Analog Stick for left/right movement
 * Tap to jump
+
 There should be at least 12 levels for the player to complete. For each five “regular” levels, there will be a “boss” level.
 
 **Regular Level:**
