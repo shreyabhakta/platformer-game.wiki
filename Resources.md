@@ -3,8 +3,8 @@ Don't worry, I got you! Down below I have links that may help you out. Note: Thi
 
 ### Can't See System Files (.git and .gitignore)
 If you are a mac user and you are unable to see your "." files such as .git and .gitignore that means macOS is hiding your system files with the "." prefix. To show these files, open up the Terminal App and run the following commands:
-> `defaults write com.apple.finder AppleShowAllFiles TRUE`
-> `killall Finder`
+1) `defaults write com.apple.finder AppleShowAllFiles TRUE`
+2) `killall Finder`
 
 # Learning Resources
 ### Unity Learn Premium
