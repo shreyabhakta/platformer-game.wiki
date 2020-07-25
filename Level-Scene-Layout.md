@@ -1,4 +1,4 @@
-# Create A New Scene
+# Building a Level
 Navigate to the Project window in your workspace. If you don't see it, go to `Window > General > Project`. Underneath the `Assets` folder, there should be a folder named `Scenes`. Right click this folder, select `Create` and then `Scene` Name the scene based on what level you are working on. When you open up the scene you just created, you should see a blank workspace with a "Main Camera" shown in the `Hierarchy` panel. Right click the empty space in this panel, go to `2D Object` and select `Tilemap`. You should now see a grid on the screen. This grid will help you "paint" tiles onto the scene. From here you want to go to `Window > 2D > Tile Palette`. A tile palette is a collection of tile png images that you can use a brush tool to dynamically add them to your scene. A `Spring Tiles` palette has already been created, but if you would like to create your own custom palette, complete the following steps:
 1) Click the drop down located on the top left of the `Tile Palette` panel, it may say "Spring Tiles" and click `Create New Palette`
 2) Name your custom palette something
@@ -9,10 +9,12 @@ Navigate to the Project window in your workspace. If you don't see it, go to `Wi
   * If some tile names conflict with existing ones, select `Create New Copy`
 Now you have created your own Tile Palette! You can select the brush tool or press `B` to start painting the tiles on to your scene.
 ### Confused?
-Check out this tutorial. Jump to the time stamp 10:55 in this [video](https://www.youtube.com/watch?v=on9nwbZngyw&list=WL&index=9&t=579s).
+Check out the How to make a 2D Game in Unity [tutorial](https://www.youtube.com/watch?v=on9nwbZngyw&list=WL&index=9&t=579s) by Brackeys. 
+* Jump to the time stamp 10:55 for a brief tilemaps walkthrough
+
 
 ADD MORE
 
 * How to add Animation
 * Reference Scenes: SampleScene and Demo
-* Brackeye Video
+* Brackeys Video
