@@ -7,14 +7,13 @@ Navigate to the Project window in your workspace. If you don't see it, go to `Wi
 4) Drag and drop your png tiles into the `Tile Palette` panel. **Make sure when you select your tiles to go to the `Inspector` panel and change the `Pixels Per Unit` to 256.**
 5) Save the tiles under `Assets > Tiles`
   * If some tile names conflict with existing ones, select `Create New Copy`
-Now you have created your own Tile Palette! You can select the brush tool or press `B` to start painting the tiles on to your scene.
+Now you have created your own Tile Palette! You can select the brush tool or press `B` to start painting the tiles on to your scene. You can check out `Assets > Scenes > SampleScene` for reference.
+
+# Animations
+HOW TO ADD ANIMATIONS ADD HERE
+
 ### Confused?
 Check out the How to make a 2D Game in Unity [tutorial](https://www.youtube.com/watch?v=on9nwbZngyw&list=WL&index=9&t=579s) by Brackeys. 
+* Jump to the time stamp 5:58 for a sorting layers walkthrough
+* Jump to the time stamp 7:10 for a coin animation walkthrough
 * Jump to the time stamp 10:55 for a brief tilemaps walkthrough
-
-
-ADD MORE
-
-* How to add Animation
-* Reference Scenes: SampleScene and Demo
-* Brackeys Video
