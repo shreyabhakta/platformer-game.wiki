@@ -12,6 +12,9 @@ Now you have created your own Tile Palette! You can select the brush tool or pre
 # Animations
 HOW TO CREATE/ADD ANIMATIONS ADD HERE
 
+# Keep In Mind
+When creating a level, make sure you keep in mind the scale of the level you are creating. For example, the Main Camera will be following the main character as it moves, and it takes up roughly 10 units by 14 units of space. There are also two main sections of each level: before the midway checkpoint, and after the midway checkpoint. So a single level could be hundreds of units wide. When creating the level obstacle course, make sure to consider player movements. Don't place unachievable or "trick shot" jumps. 
+
 ### Confused?
 Check out the How to make a 2D Game in Unity [tutorial](https://www.youtube.com/watch?v=on9nwbZngyw&list=WL&index=9&t=579s) by Brackeys. 
 * Jump to the time stamp 5:58 for a sorting layers walkthrough
