@@ -10,7 +10,7 @@ Navigate to the Project window in your workspace. If you don't see it, go to `Wi
 Now you have created your own Tile Palette! You can select the brush tool or press `B` to start painting the tiles on to your scene. You can check out `Assets > Scenes > SampleScene` for reference.
 
 # Animations
-HOW TO ADD ANIMATIONS ADD HERE
+HOW TO CREATE/ADD ANIMATIONS ADD HERE
 
 ### Confused?
 Check out the How to make a 2D Game in Unity [tutorial](https://www.youtube.com/watch?v=on9nwbZngyw&list=WL&index=9&t=579s) by Brackeys. 
