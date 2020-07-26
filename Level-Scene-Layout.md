@@ -9,9 +9,6 @@ Navigate to the Project window in your workspace. If you don't see it, go to `Wi
   * If some tile names conflict with existing ones, select `Create New Copy`
 Now you have created your own Tile Palette! You can select the brush tool or press `B` to start painting the tiles on to your scene. You can check out `Assets > Scenes > SampleScene` for reference.
 
-# Animations
-HOW TO CREATE/ADD ANIMATIONS ADD HERE
-
 # Keep In Mind
 When creating a level, make sure you keep in mind the scale of the level you are creating. For example, the Main Camera will be following the main character as it moves, and it takes up roughly 10 units by 14 units of space. There are also two main sections of each level: before the midway checkpoint, and after the midway checkpoint. So a single level could be hundreds of units wide. When creating the level obstacle course, make sure to consider player movements. Don't place unachievable or "trick shot" jumps. 
 
