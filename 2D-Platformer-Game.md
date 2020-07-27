@@ -16,8 +16,6 @@ At the end of the four weeks I want a level-based 2D platform game. The user sho
 * Analog Stick for left/right movement
 * Tap to jump
 
-There should be at least 12 levels for the player to complete. For each five “regular” levels, there will be a “boss” level.
-
 ## Regular Level:
 * Player should be able to collect coin-like objects
 * Player should encounter at least five enemy objects
@@ -26,7 +24,7 @@ There should be at least 12 levels for the player to complete. For each five “
   * If the player “dies” beyond this point, the player should respawn at the checkpoint. Else the player should respawn at the level starting point
 * Player should reach the end checkpoint to complete level
 
-### Boss Level:
+## Boss Level:
 * Player should be able to collect coin-like objects
 * Player should encounter at least seven enemy objects
 * Player should encounter mid-way checkpoint
