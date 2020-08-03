@@ -7,3 +7,4 @@ Welcome to the platformer-game wiki!
 * Level Select
 * Audio Clips
 * Settings Screen
+* Player Health
